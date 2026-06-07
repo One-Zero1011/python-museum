@@ -1,0 +1,9 @@
+﻿id,name,text,image_path,advance_type,advance_value
+1,소행,박물관에 오신 것을 환영합니다.,assets/image/npc/curatorNomal.png,space,
+2,소행,당신은...새 박물관 관장인가요?,assets/image/npc/curatorNomal.png,space,
+3,소행,저는 박물관 큐레이터이자 당신이 박물관을 운영하는 것을 도와줄 소행입니다.,assets/image/npc/curatorNomal.png,space,
+4,소행,먼저 박물관의 기본적인 운영 방식을 설명해 드릴게요.,assets/image/npc/curatorNomal.png,space,
+5,소행,첫 번째입니다. N 키를 눌러 새로운 방을 하나 추가하세요. 방을 추가해야 다음 설명으로 넘어갈 수 있습니다.,assets/image/npc/curatorNomal.png,action,add_room
+6,소행,좋습니다. 이제 아래 유물 팔레트에서 아무 유물이나 골라 방으로 드래그해서 설치하세요. 방에 드롭되어야 다음 단계가 진행됩니다.,assets/image/npc/curatorNomal.png,action,install_artifact
+7,소행,마지막입니다. 방에 설치된 유물을 다시 탭 메뉴 쪽으로 끌어오세요. 인벤토리로 돌아가야 튜토리얼이 이어집니다.,assets/image/npc/curatorNomal.png,action,return_artifact
+8,소행,좋아요. 기본 설계는 끝났습니다. 이제 스페이스를 눌러 튜토리얼을 마무리하고 본격 운영으로 들어가세요.,assets/image/npc/curatorNomal.png,space,

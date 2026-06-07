@@ -1,0 +1,309 @@
+{
+  "current_day": 209,
+  "money": 1600,
+  "trendy": 0,
+  "time": 0,
+  "tutorial_done": true,
+  "entry_fee": 300,
+  "museum_setup": {
+    "money": 1600,
+    "room_cost": 1200,
+    "reputation": 76,
+    "cumulative_wealth": 183000,
+    "cumulative_artifacts": 287,
+    "artifact_inventory": {
+      "자수 복주머니": {
+        "count": 0,
+        "image_path": "assets/image/relics/embroidered_red_pouch.png"
+      },
+      "흑칠 사각패": {
+        "count": 0,
+        "image_path": "assets/image/relics/black_lacquer_square_panel.png"
+      },
+      "흑칠 원형패": {
+        "count": 0,
+        "image_path": "assets/image/relics/black_lacquer_round_panel.png"
+      },
+      "나전 원형합": {
+        "count": 0,
+        "image_path": "assets/image/relics/mother_of_pearl_tray.png"
+      },
+      "청동 술장식": {
+        "count": 0,
+        "image_path": "assets/image/relics/bronze_hanging_pendant.png"
+      },
+      "조각 원통 노리개": {
+        "count": 0,
+        "image_path": "assets/image/relics/carved_cylinder_norigae.png"
+      },
+      "비단 술장식": {
+        "count": 0,
+        "image_path": "assets/image/relics/long_silk_tassel.png"
+      },
+      "구슬 장식끈": {
+        "count": 0,
+        "image_path": "assets/image/relics/beaded_tassel_string.png"
+      },
+      "황색 자수주머니": {
+        "count": 0,
+        "image_path": "assets/image/relics/yellow_embroidered_pouch.png"
+      },
+      "나무 경첩함": {
+        "count": 0,
+        "image_path": "assets/image/relics/wooden_hinged_box.png"
+      },
+      "청화 백자합": {
+        "count": 0,
+        "image_path": "assets/image/relics/blue_white_lidded_bowl.png"
+      },
+      "금동 불상": {
+        "count": 0,
+        "image_path": "assets/image/relics/gilt_bronze_buddha.png"
+      },
+      "금제 귀걸이": {
+        "count": 0,
+        "image_path": "assets/image/relics/gold_earrings_pair.png"
+      },
+      "금제 고리장식": {
+        "count": 0,
+        "image_path": "assets/image/relics/gold_single_pendant_set.png"
+      },
+      "금제 잎장식": {
+        "count": 0,
+        "image_path": "assets/image/relics/gold_double_leaf_set.png"
+      }
+    },
+    "artifact_names": [
+      "자수 복주머니",
+      "흑칠 사각패",
+      "흑칠 원형패",
+      "나전 원형합",
+      "청동 술장식",
+      "조각 원통 노리개",
+      "비단 술장식",
+      "구슬 장식끈",
+      "황색 자수주머니",
+      "나무 경첩함",
+      "청화 백자합",
+      "금동 불상",
+      "금제 귀걸이",
+      "금제 고리장식",
+      "금제 잎장식"
+    ],
+    "tab_items": {
+      "0": [],
+      "1": [
+        {
+          "id": 1,
+          "name": "크림 벽지",
+          "unlock": 0,
+          "price": 100,
+          "image_path": "",
+          "color": "255,230,200"
+        },
+        {
+          "id": 2,
+          "name": "하늘 벽지",
+          "unlock": 0,
+          "price": 120,
+          "image_path": "",
+          "color": "200,220,255"
+        },
+        {
+          "id": 3,
+          "name": "장미 벽지",
+          "unlock": 0,
+          "price": 140,
+          "image_path": "",
+          "color": "255,190,190"
+        },
+        {
+          "id": 4,
+          "name": "숲 벽지",
+          "unlock": 0,
+          "price": 160,
+          "image_path": "",
+          "color": "190,230,190"
+        }
+      ],
+      "2": [
+        {
+          "id": 1,
+          "name": "밝은 천장",
+          "unlock": 0,
+          "price": 90,
+          "image_path": "",
+          "color": "235,235,235"
+        },
+        {
+          "id": 2,
+          "name": "회색 천장",
+          "unlock": 0,
+          "price": 110,
+          "image_path": "",
+          "color": "200,200,200"
+        },
+        {
+          "id": 3,
+          "name": "나무 천장",
+          "unlock": 0,
+          "price": 130,
+          "image_path": "",
+          "color": "180,150,110"
+        }
+      ],
+      "3": [
+        {
+          "id": 1,
+          "name": "나무 바닥",
+          "unlock": 0,
+          "price": 100,
+          "image_path": "",
+          "color": "190,160,110"
+        },
+        {
+          "id": 2,
+          "name": "밝은 바닥",
+          "unlock": 0,
+          "price": 120,
+          "image_path": "",
+          "color": "210,190,160"
+        },
+        {
+          "id": 3,
+          "name": "짙은 바닥",
+          "unlock": 0,
+          "price": 140,
+          "image_path": "",
+          "color": "160,120,90"
+        }
+      ],
+      "4": [
+        {
+          "id": 1,
+          "name": "액자",
+          "unlock": 0,
+          "price": 80,
+          "image_path": "assets/image/decoration/frame.png",
+          "color": "210,190,150"
+        },
+        {
+          "id": 2,
+          "name": "조각상",
+          "unlock": 0,
+          "price": 120,
+          "image_path": "assets/image/decoration/statue.png",
+          "color": "180,180,190"
+        },
+        {
+          "id": 3,
+          "name": "식물",
+          "unlock": 0,
+          "price": 100,
+          "image_path": "assets/image/decoration/plant.png",
+          "color": "140,200,140"
+        },
+        {
+          "id": 4,
+          "name": "시계",
+          "unlock": 0,
+          "price": 150,
+          "image_path": "assets/image/decoration/clock.png",
+          "color": "200,170,120"
+        }
+      ]
+    },
+    "rooms": [
+      {
+        "room_id": 1,
+        "artifact": "비단 술장식",
+        "wallpaper": [
+          255,
+          190,
+          190
+        ],
+        "ceiling": [
+          235,
+          235,
+          235
+        ],
+        "floor": [
+          160,
+          120,
+          90
+        ],
+        "decorations": [
+          {
+            "id": 1,
+            "name": "액자",
+            "unlock": 0,
+            "price": 80,
+            "image_path": "assets/image/decoration/frame.png",
+            "color": "210,190,150",
+            "x": 0.05723905723905724,
+            "y": 0.06779661016949153,
+            "rotation": 44.02897806892082,
+            "scale": 1.9
+          },
+          {
+            "id": 4,
+            "name": "시계",
+            "unlock": 0,
+            "price": 150,
+            "image_path": "assets/image/decoration/clock.png",
+            "color": "200,170,120",
+            "x": 0.8754208754208754,
+            "y": 0.2598870056497175,
+            "rotation": 0,
+            "scale": 2.0
+          },
+          {
+            "id": 2,
+            "name": "조각상",
+            "unlock": 0,
+            "price": 120,
+            "image_path": "assets/image/decoration/statue.png",
+            "color": "180,180,190",
+            "x": 0.8585858585858586,
+            "y": 1.0,
+            "rotation": 0,
+            "scale": 1.8000000000000007
+          }
+        ]
+      },
+      {
+        "room_id": 2,
+        "artifact": "흑칠 사각패",
+        "wallpaper": [
+          200,
+          220,
+          255
+        ],
+        "ceiling": [
+          200,
+          200,
+          200
+        ],
+        "floor": [
+          190,
+          160,
+          110
+        ],
+        "decorations": [
+          {
+            "id": 3,
+            "name": "식물",
+            "unlock": 0,
+            "price": 100,
+            "image_path": "assets/image/decoration/plant.png",
+            "color": "140,200,140",
+            "x": 0.10437710437710437,
+            "y": 1.0,
+            "rotation": 0,
+            "scale": 1.4000000000000004
+          }
+        ]
+      }
+    ]
+  }
+}

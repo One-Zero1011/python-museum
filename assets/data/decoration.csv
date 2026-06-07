@@ -1,0 +1,5 @@
+﻿id,name,unlock,price,image_path,color
+1,액자,0,80,assets/image/decoration/frame.png,"210,190,150"
+2,조각상,0,120,assets/image/decoration/statue.png,"180,180,190"
+3,식물,0,100,assets/image/decoration/plant.png,"140,200,140"
+4,시계,0,150,assets/image/decoration/clock.png,"200,170,120"
